@@ -1,0 +1,87 @@
+#navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  align-self: stretch;
+  display: flex;
+  justify-content: flex-end;
+  padding: 12px 24px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 24px;
+}
+
+.navbar-links a {
+  color: var(--text-h);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar-links a:hover {
+  color: var(--accent);
+}
+
+.navbar-toggle {
+  display: none;
+}
+
+/* Keep section headings from hiding under the sticky navbar after a jump */
+section[id] {
+  scroll-margin-top: 72px;
+}
+
+@media (max-width: 768px) {
+  #navbar {
+    flex-wrap: wrap;
+  }
+
+  .navbar-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  .navbar-toggle:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .navbar-toggle-bar {
+    display: block;
+    height: 2px;
+    width: 100%;
+    background: var(--text-h);
+    border-radius: 1px;
+  }
+
+  .navbar-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+  }
+
+  .navbar-links.open {
+    display: flex;
+  }
+
+  .navbar-links a {
+    display: block;
+    padding: 12px 0;
+  }
+}
