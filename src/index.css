@@ -6,6 +6,11 @@
   --radius: 8px;
   font-family: system-ui, sans-serif;
   line-height: 1.6;
+  --text-h: #ffffff;
+  --border: #33456b;
+  --heading: system-ui, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+  --code-bg: #1a2b52;
 }
 
 body {
