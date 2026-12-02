@@ -9,10 +9,11 @@ const projects = [
         tech: ['ESP32', 'Raspberry Pi', 'MQTT', 'Node-RED', 'InfluxDB', 'Vue'],
     },
     {
-        id: 'paintball',
-        title: 'Automated Paintball Sentry',
-        summary: 'I built an automated sentry from a mmWave sensor and a paintball gun connected to a relay.  ',
-        tech: ['ESP32','mmWave radar sensor','ESP-NOW','Relay'],
+        id: 'mmwave-turret',
+        title: 'mmWave Sentry Turret',
+        summary: 'A two-unit control system where ESP32 microcontrollers read a mmWave radar sensor and drive a solenoid trigger, with safety interlocks on every burst.',
+        problem: 'A competitive paintball course wanted a live-fire track themed on Medal of Honor missions, which needed a remotely operated target that reacts to people walking through it.',
+        tech: ['ESP32 (x2)', 'mmWave radar', 'ESP-NOW', 'Solenoid actuator'],
     },
 ];
 
