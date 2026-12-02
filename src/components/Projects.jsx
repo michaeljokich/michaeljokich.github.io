@@ -5,7 +5,7 @@ function Projects(){
     return(
         <section id="projects">
             <h2>Projects</h2>
-            {projects.map((p) => <ProjectCard key={p.id} project={p} />)}
+            <div className="project-grid">{projects.map((p) => <ProjectCard key={p.id} project={p} />)}</div>
         </section>
     );
 }

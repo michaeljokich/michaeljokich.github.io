@@ -6,7 +6,13 @@ function ProjectCard({ project }) {
             {project.problem ? (
                 <>
                     <p><strong>Problem:</strong> {project.problem}</p>
-                    <p><strong>What I built:</strong> {project.built}</p>
+                    {project.role && (
+                        <p><strong>My role:</strong> {project.role}</p>
+                    )}
+                    <p><strong>{project.builtLabel ?? 'What I built'}:</strong> {project.built}</p>
+                    {project.result && (
+                        <p><strong>Result:</strong> {project.result}</p>
+                    )}
                 </>
             ) : (
                 <p>{project.summary}</p>
