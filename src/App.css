@@ -31,10 +31,20 @@
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 24px;
 }
-.project-card {
+.project-card,
+.card {
   border: 1px solid var(--muted);
   border-radius: var(--radius);
   padding: 20px;
+}
+/* Vertical list of cards for Experience */
+.card-stack {
+  display: grid;
+  gap: 24px;
+}
+/* Dates and other secondary details */
+.card-meta {
+  color: var(--muted);
 }
 /* Cancel the card's padding so the image runs edge to edge */
 .project-card-image {
