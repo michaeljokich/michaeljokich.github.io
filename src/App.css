@@ -36,3 +36,12 @@
   border-radius: var(--radius);
   padding: 20px;
 }
+/* Cancel the card's padding so the image runs edge to edge */
+.project-card-image {
+  display: block;
+  width: calc(100% + 40px);
+  height: auto;
+  margin: -20px -20px 16px;
+  /* 1px less than the card's radius so it sits inside the border */
+  border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+}
