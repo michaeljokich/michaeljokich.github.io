@@ -2,6 +2,14 @@
 function ProjectCard({ project }) {
     return (
         <article className="project-card">
+            {project.image && (
+                <img
+                    className="project-card-image"
+                    src={project.image}
+                    alt={project.imageAlt}
+                    loading="lazy"
+                />
+            )}
             <h3>{project.title}</h3>
             {project.problem ? (
                 <>
