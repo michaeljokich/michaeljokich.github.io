@@ -171,4 +171,34 @@
 body:has(.project-dialog[open]) {
   overflow: hidden;
 }
- 
+
+/* Space between sections */
+section {
+  padding-block: 72px;
+  scroll-margin-top: 24px;
+}
+
+/* A quiet divider above every section except the hero */
+section:not(.hero) {
+  border-top: 1px solid var(--border);
+}
+
+/* Room under each section heading */
+section h2 {
+  margin: 0 0 24px;
+}
+
+/* A bit less space on phones */
+@media (max-width: 600px) {
+  section {
+    padding-block: 48px;
+  }
+}
+
+.hero { text-align: center; }
+
+/* Center the About section's text, like the hero */
+#about,
+#about p {
+  text-align: center;
+}
