@@ -1,0 +1,94 @@
+import { useEffect, useRef } from 'react';
+
+// A detail view built on the browser's native <dialog> element.
+// showModal() gives us, for free: a backdrop, Escape to close,
+// focus kept inside the dialog, and focus returned to the
+// "Read more" button when it closes.
+function ProjectDialog({ project, onClose }) {
+  const dialogRef = useRef(null);
+
+  // Sync the browser dialog with React state:
+  // a project means "open", null means "closed".
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    if (project && !dialog.open) dialog.showModal();
+    if (!project && dialog.open) dialog.close();
+  }, [project]);
+
+  // A click on the backdrop lands on the <dialog> itself,
+  // because the inner wrapper covers all of its content area.
+  function handleClick(event) {
+    if (event.target === dialogRef.current) onClose();
+  }
+
+  const images = project
+    ? [
+        ...(project.image ? [{ src: project.image, alt: project.imageAlt }] : []),
+        ...(project.gallery ?? []),
+      ]
+    : [];
+
+  return (
+    <dialog
+      ref={dialogRef}
+      className="project-dialog"
+      aria-labelledby="project-dialog-title"
+      onClose={onClose}
+      onClick={handleClick}
+    >
+      {project && (
+        <div className="project-dialog-body">
+          <button type="button" className="dialog-close" onClick={onClose} aria-label="Close">
+            ×
+          </button>
+
+          <h3 id="project-dialog-title">{project.title}</h3>
+
+          <h4>Problem</h4>
+          <p>{project.problem}</p>
+
+          {project.build && (
+            <>
+              <h4>What I built</h4>
+              <p>{project.build}</p>
+            </>
+          )}
+
+          {project.safety && (
+            <>
+              <h4>Safety features</h4>
+              <ul>
+                {project.safety.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </>
+          )}
+
+          {project.result && (
+            <>
+              <h4>Result</h4>
+              <p>{project.result}</p>
+            </>
+          )}
+
+          {images.length > 0 && (
+            <div className="dialog-gallery">
+              {images.map((img) => (
+                <img key={img.src} src={img.src} alt={img.alt} loading="lazy" />
+              ))}
+            </div>
+          )}
+
+          <ul className="dialog-tech" aria-label="Technologies">
+            {project.tech.map((t) => (
+              <li key={t}>{t}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </dialog>
+  );
+}
+
+export default ProjectDialog;

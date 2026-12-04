@@ -1,5 +1,5 @@
 
-function ProjectCard({ project }) {
+function ProjectCard({ project, onOpen }) {
     return (
         <article className="project-card">
             {project.image && (
@@ -28,6 +28,14 @@ function ProjectCard({ project }) {
             <ul>
                 {project.tech.map((t) => <li key={t}>{t}</li>)}
             </ul>
+
+            <button
+                type="button"
+                className="read-more"
+                aria-label={`Read more about ${project.title}`}
+                onClick={() => onOpen(project)}
+                >Read more
+                </button>
         </article>
     );
 }
