@@ -1,5 +1,9 @@
 import { useState } from 'react';
+import useActiveSection from '../hooks/useActiveSection';
 import './Navbar.css';
+
+// Defined outside the component so the hook gets the same array every render
+const SECTION_IDS = ['about', 'projects', 'experience', 'education', 'contact'];
 
 const links = [
     { id: 'about', label: 'About' },
@@ -11,6 +15,7 @@ const links = [
 
 function Navbar(){
     const [open, setOpen] = useState(false);
+    const activeId = useActiveSection(SECTION_IDS);
 
     return(
         <nav id="navbar" aria-label="Main">
@@ -29,7 +34,11 @@ function Navbar(){
             <ul id="navbar-links" className={open ? 'navbar-links open' : 'navbar-links'}>
                 {links.map((link) => (
                     <li key={link.id}>
-                        <a href={`#${link.id}`} onClick={() => setOpen(false)}>
+                        <a
+                            href={`#${link.id}`}
+                            aria-current={activeId === link.id ? 'true' : undefined}
+                            onClick={() => setOpen(false)}
+                        >
                             {link.label}
                         </a>
                     </li>
