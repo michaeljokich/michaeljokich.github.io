@@ -86,3 +86,89 @@
   color: var(--muted);
   font-size: 0.9rem;
 }
+
+/* Add to the end of App.css */
+ 
+.read-more {
+  margin-top: 12px;
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 6px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+.read-more:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+.read-more:focus-visible,
+.dialog-close:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+ 
+.project-dialog {
+  padding: 0;
+  width: min(720px, 92vw);
+  max-height: 88vh;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--text);
+}
+.project-dialog::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
+.project-dialog-body {
+  position: relative;
+  padding: 28px 24px 24px;
+}
+.project-dialog h4 {
+  color: var(--accent);
+  margin: 20px 0 6px;
+}
+.dialog-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: transparent;
+  color: var(--text);
+  border: none;
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.dialog-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+.dialog-gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+.dialog-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+.dialog-tech li {
+  border: 1px solid var(--muted);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.85rem;
+}
+ 
+/* Stop the page behind the dialog from scrolling */
+body:has(.project-dialog[open]) {
+  overflow: hidden;
+}
+ 
