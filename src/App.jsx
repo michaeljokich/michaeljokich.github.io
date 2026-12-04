@@ -11,12 +11,14 @@ function App() {
   return (
     <section id="center">
       <Navbar/>
-      <Hero/>
-      <About/>
-      <Projects/>
-      <Experience/>
-      <Education/>
-      <Contact/>
+      <main>
+        <Hero/>
+        <About/>
+        <Projects/>
+        <Experience/>
+        <Education/>
+        <Contact/>
+      </main>
     </section>
   )
 }
