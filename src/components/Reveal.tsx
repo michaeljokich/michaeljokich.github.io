@@ -1,9 +1,8 @@
-import { useEffect, useRef, useState } from 'react';
-
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 // Fades its children in the first time they scroll into view.
 // If the browser can't watch scrolling, content is simply shown.
-function Reveal({ children }) {
-  const ref = useRef(null);
+function Reveal({ children }: { children: ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
   const [shown, setShown] = useState(() => !('IntersectionObserver' in window));
 
   useEffect(() => {
@@ -18,7 +17,7 @@ function Reveal({ children }) {
       },
       { threshold: 0.15 },
     );
-    observer.observe(ref.current);
+    if (ref.current) observer.observe(ref.current);
 
     return () => observer.disconnect();
   }, [shown]);

@@ -1,23 +1,30 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, type MouseEvent } from 'react';
+import type { Project } from '../data/projects';
+
+type ProjectDialogProps = {
+  project: Project | null;
+  onClose: () => void;
+}
 
 // A detail view built on the browser's native <dialog> element.
 // showModal() gives us, for free: a backdrop, Escape to close,
 // focus kept inside the dialog, and focus returned to the
 // "Read more" button when it closes.
-function ProjectDialog({ project, onClose }) {
-  const dialogRef = useRef(null);
+function ProjectDialog({ project, onClose }: ProjectDialogProps) {
+  const dialogRef = useRef<HTMLDialogElement>(null);
 
   // Sync the browser dialog with React state:
   // a project means "open", null means "closed".
   useEffect(() => {
     const dialog = dialogRef.current;
+    if (!dialog) return;
     if (project && !dialog.open) dialog.showModal();
     if (!project && dialog.open) dialog.close();
   }, [project]);
 
   // A click on the backdrop lands on the <dialog> itself,
   // because the inner wrapper covers all of its content area.
-  function handleClick(event) {
+  function handleClick(event: MouseEvent<HTMLDialogElement>) {
     if (event.target === dialogRef.current) onClose();
   }
 
