@@ -2,13 +2,14 @@ import { useState } from 'react';
 import ProjectCard from './ProjectCard';
 import ProjectDialog from './ProjectDialog'; // NEW 1: bring in the dialog
 import projects from '../data/projects';
+import type { Project } from '../data/projects';
 
 // Every tech used by any project, without duplicates, A to Z
 const allTech = [...new Set(projects.flatMap((p) => p.tech))].sort();
 
 function Projects() {
-  const [selected, setSelected] = useState(null); // null = show all
-  const [openProject, setOpenProject] = useState(null); // NEW 2: which project's details are open (null = none)
+  const [selected, setSelected] = useState<string | null>(null);
+  const [openProject, setOpenProject] = useState<Project | null>(null);
 
   // Derived: calculated each render, never stored
   const visible = selected

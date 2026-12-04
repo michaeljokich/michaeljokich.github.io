@@ -3,8 +3,8 @@ import { useEffect, useState } from 'react';
 // Returns the id of the section currently in the middle of the screen.
 // Pass a list of section ids that is defined OUTSIDE your component,
 // so the same array is reused on every render and the effect runs once.
-export default function useActiveSection(ids) {
-  const [activeId, setActiveId] = useState(null);
+export default function useActiveSection(ids: string[]) {
+  const [activeId, setActiveId] = useState<string | null>(null);
 
   useEffect(() => {
     // Older browsers (and the test environment) lack IntersectionObserver.
