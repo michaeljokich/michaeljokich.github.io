@@ -1,26 +1,27 @@
-import './App.css'
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import About from './components/About'
-import Projects from './components/Projects'
-import Experience from './components/Experience'
-import Education from './components/Education'
-import Contact from './components/Contact'
+import './App.css';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import About from './components/About';
+import Projects from './components/Projects';
+import Experience from './components/Experience';
+import Education from './components/Education';
+import Contact from './components/Contact';
+import Reveal from './components/Reveal';
 
 function App() {
   return (
-    <section id="center">
-      <Navbar/>
+    <>
+      <Navbar />
       <main>
-        <Hero/>
-        <About/>
-        <Projects/>
-        <Experience/>
-        <Education/>
-        <Contact/>
+        <Hero />
+        <Reveal><About /></Reveal>
+        <Reveal><Projects /></Reveal>
+        <Reveal><Experience /></Reveal>
+        <Reveal><Education /></Reveal>
+        <Reveal><Contact /></Reveal>
       </main>
-    </section>
-  )
+    </>
+  );
 }
 
-export default App
+export default App;
