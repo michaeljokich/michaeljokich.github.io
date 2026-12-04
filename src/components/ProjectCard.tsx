@@ -1,5 +1,12 @@
+import type { Project } from '../data/projects';
 
-function ProjectCard({ project, onOpen }) {
+type ProjectCardProps = {
+  project: Project;
+  onOpen: (project: Project) => void;
+};
+
+function ProjectCard({ project, onOpen }: ProjectCardProps) {
+
     return (
         <article className="project-card">
             {project.image && (

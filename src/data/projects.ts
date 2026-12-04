@@ -1,6 +1,21 @@
+export type Project = {
+  id: string;
+  title: string;
+  problem: string;
+  tech: string[];
+  summary?: string;
+  build?: string;
+  safety?: string[];
+  result?: string;
+  image?: string;
+  imageAlt?: string;
+  gallery?: { src: string; alt: string }[];
+  builtLabel?: string;
+  built?: string;
+  role?: string;
+};
 
-
-const projects = [
+const projects: Project[] = [
     {
         id: 'irrigation',
         title: 'Rainwater Irrigation Controller',
