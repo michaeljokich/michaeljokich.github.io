@@ -18,7 +18,7 @@ export type Project = {
 const projects: Project[] = [
     {
         id: 'irrigation',
-        title: 'Rainwater Irrigation Controller',
+        title: 'Rainwater Harvesting Irrigation System',
         problem: 'As a novice gardener with a busy schedule, I kept forgetting to water my backyard garden and never knew what to plant.',
         build: 'An ESP32 controller drives a pump and two solenoid valves, with a Hall-effect flow sensor and a float switch. A Raspberry Pi runs Mosquitto MQTT, Node-RED, InfluxDB and a Vue.js dashboard in Docker for weekly scheduling, weather telemetry and garden zone management.',
         safety: [
@@ -36,7 +36,7 @@ const projects: Project[] = [
     },
     {
         id: 'mmwave-turret',
-        title: 'mmWave Sentry Turret',
+        title: 'Remote Operated Paintball Sentry',
         problem: 'A competitive paintball course wanted a live-fire track themed on Medal of Honor missions, which needed a remotely operated target that reacts to people walking through it.',
         build: 'Two ESP32 nodes. One reads 24GHz mmWave radar over UART and sends trigger packets over ESP-NOW; the other drives a relay-controlled solenoid. A handheld touchscreen sets sleep time, shot count and rate of fire.',
         safety: [

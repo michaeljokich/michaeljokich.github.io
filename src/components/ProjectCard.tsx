@@ -9,6 +9,7 @@ function ProjectCard({ project, onOpen }: ProjectCardProps) {
 
     return (
         <article className="project-card">
+            <h3>{project.title}</h3>
             {project.image && (
                 <img
                     className="project-card-image"
@@ -17,7 +18,6 @@ function ProjectCard({ project, onOpen }: ProjectCardProps) {
                     loading="lazy"
                 />
             )}
-            <h3>{project.title}</h3>
             {project.problem ? (
                 <>
                     <p><strong>Problem:</strong> {project.problem}</p>
