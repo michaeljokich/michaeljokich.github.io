@@ -4,7 +4,7 @@ function Education(){
     return(
         <section id="education">
             <h2>Education</h2>
-            <article className="card">
+            <article className="card lift-card">
                 <h3>{education.degree}</h3>
                 <p>{education.school}</p>
                 <p>{education.college}</p>
