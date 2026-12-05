@@ -355,3 +355,29 @@ nav a[aria-current='true'] {
 .project-card-image {
   margin-bottom: 1rem;
 }
+
+/* Softer photos: rounded corners, a faint frame, depth, toned down for the dark theme */
+.project-card-image {
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  filter: brightness(0.9) saturate(0.95);
+  transition: filter 0.25s ease, transform 0.25s ease;
+}
+
+/* When you hover a card, its photo brightens and lifts a touch */
+.project-card:hover .project-card-image {
+  filter: none;
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card-image { transition: none; }
+  .project-card:hover .project-card-image { transform: none; }
+}
+
+/* Match the photos inside the Read more dialog */
+.dialog-gallery img {
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
