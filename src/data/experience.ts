@@ -12,14 +12,14 @@ const experience = [
   },
   {
     id: 'mycologic',
-    role: 'Software Engineering Intern',
+    role: 'Embedded Software Mentee (informal)',
     company: 'MycoLogic',
     location: 'Kennesaw, GA',
     dates: 'Nov 2024 – Apr 2025',
     points: [
-      'Wrote a multi-tier sensor-failure fallback routine in C++ on a ProductivityOpen P1AM-200 PLC testbed to protect mushroom humidity control against hardware faults.',
-      'Programmed automatic failover from closed-loop PID control to an open-loop estimate from outdoor humidity and exhaust fan speed, falling back to a fixed timer if both sensors fail.',
-      'Validated fault transitions in code reviews and debugging sessions with the lead developer.',
+      'Contributed C++ fixes to a multi-tier sensor-failure fallback routine on a ProductivityOpen P1AM-200 PLC test-bench prototype for mushroom humidity control.',
+      'Studied failover from closed-loop PID/threshold control to an open-loop humidity estimate (outdoor humidity and exhaust fan speed), with a fixed timer if both sensors fail.',
+      'Took part in code reviews and debugging sessions with the lead developer on fault transitions.',
     ],
   },
   {
