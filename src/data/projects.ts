@@ -13,6 +13,7 @@ export type Project = {
   builtLabel?: string;
   built?: string;
   role?: string;
+  links?: { label: string; href: string }[];
 };
 
 const projects: Project[] = [
@@ -63,6 +64,10 @@ const projects: Project[] = [
         tech: ['Google ADK', 'TypeScript','Google Search API'],
         build: 'I designed the multi-agent architecture in Google ADK with one teammate: how the agents coordinate and pass data. Two teammates built the database backend and frontend.',
         result: 'The app checks user claims against trusted sources and against the initial AI response to flag hallucinations.',
+        links: [
+            { label: 'Code on GitHub', href: 'https://github.com/SP-201-AgenticMA-Green/veritas' },
+            { label: 'Watch presentation', href: 'https://www.youtube.com/watch?v=ZQDd689Z5dQ' },
+        ],
     },
 ];
 
