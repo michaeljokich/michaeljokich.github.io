@@ -89,7 +89,7 @@ function ProjectDialog({ project, onClose }: ProjectDialogProps) {
               src={project.video.src}
               poster={project.video.poster}
               controls
-              muted
+              muted={!project.video.hasAudio}
               playsInline
               preload="none"
             />
