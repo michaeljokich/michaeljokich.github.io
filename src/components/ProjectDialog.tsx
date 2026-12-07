@@ -28,9 +28,13 @@ function ProjectDialog({ project, onClose }: ProjectDialogProps) {
     if (event.target === dialogRef.current) onClose();
   }
 
+  // Skip the main image in the gallery when a video is shown:
+  // the video's poster already is that image.
   const images = project
     ? [
-        ...(project.image ? [{ src: project.image, alt: project.imageAlt }] : []),
+        ...(project.image && !project.video
+          ? [{ src: project.image, alt: project.imageAlt ?? '' }]
+          : []),
         ...(project.gallery ?? []),
       ]
     : [];
@@ -77,6 +81,18 @@ function ProjectDialog({ project, onClose }: ProjectDialogProps) {
               <h4>Result</h4>
               <p>{project.result}</p>
             </>
+          )}
+
+          {project.video && (
+            <video
+              className="dialog-video"
+              src={project.video.src}
+              poster={project.video.poster}
+              controls
+              muted
+              playsInline
+              preload="none"
+            />
           )}
 
           {images.length > 0 && (
