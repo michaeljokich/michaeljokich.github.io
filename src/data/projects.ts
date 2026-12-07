@@ -14,6 +14,7 @@ export type Project = {
   built?: string;
   role?: string;
   links?: { label: string; href: string }[];
+  video?: { src: string; poster: string };
 };
 
 const projects: Project[] = [
@@ -68,6 +69,9 @@ const projects: Project[] = [
             { label: 'Code on GitHub', href: 'https://github.com/SP-201-AgenticMA-Green/veritas' },
             { label: 'Watch presentation', href: 'https://www.youtube.com/watch?v=ZQDd689Z5dQ' },
         ],
+          image: '/images/veritas-poster.webp',
+          imageAlt: 'Veritas web app showing a claim being checked against sources',
+          video: { src: '/videos/veritas-demo.mp4', poster: '/images/veritas-poster.webp' },
     },
 ];
 
