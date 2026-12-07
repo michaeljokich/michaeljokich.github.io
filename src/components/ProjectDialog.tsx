@@ -32,7 +32,7 @@ function ProjectDialog({ project, onClose }: ProjectDialogProps) {
   // the video's poster already is that image.
   const images = project
     ? [
-        ...(project.image && !project.video
+        ...(project.image && project.image !== project.video?.poster
           ? [{ src: project.image, alt: project.imageAlt ?? '' }]
           : []),
         ...(project.gallery ?? []),
