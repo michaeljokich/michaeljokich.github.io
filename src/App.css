@@ -464,3 +464,31 @@ nav a[aria-current='true'] {
   font-size: 0.9rem;
 }
  
+/* Hero: text on the left, round photo on the right; stacks on phones */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+
+.hero-photo {
+  flex: none;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 700px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .hero-photo {
+    width: 160px;
+    height: 160px;
+  }
+}

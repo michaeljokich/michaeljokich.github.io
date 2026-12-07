@@ -36,6 +36,7 @@ const projects: Project[] = [
               { src: '/images/garden-cart-finished.webp', alt: 'Finished garden cart holding planter buckets in the backyard' },
               { src: '/images/controller-enclosure-pump.webp', alt: 'Controller enclosure and pump on the workbench during development' },
         ],
+        video: { src: '/videos/irrigation-watering-demo.mp4', poster: '/images/irrigation-watering-poster.webp' },
         built: 'An automated rainwater harvesting irrigation controller with a full software stack. It waters six containers across two zones on a schedule, adjusting to outdoor weather. A pump delivers about one gallon per container on each scheduled day. I\'m now tuning its software and behavior for growing vegetables.',
         tech: ['ESP32', 'Raspberry Pi', 'MQTT', 'Node-RED', 'InfluxDB', 'Vue'],
         image: '/images/irrigation-system.webp',
