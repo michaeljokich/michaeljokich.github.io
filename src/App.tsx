@@ -7,6 +7,7 @@ import Experience from './components/Experience';
 import Education from './components/Education';
 import Contact from './components/Contact';
 import Reveal from './components/Reveal';
+import Skills from './components/Skills';
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
       <main>
         <Hero />
         <Reveal><About /></Reveal>
+        <Reveal><Skills /></Reveal>
         <Reveal><Projects /></Reveal>
         <Reveal><Experience /></Reveal>
         <Reveal><Education /></Reveal>

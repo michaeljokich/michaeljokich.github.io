@@ -3,10 +3,11 @@ import useActiveSection from '../hooks/useActiveSection';
 import './Navbar.css';
 
 // Defined outside the component so the hook gets the same array every render
-const SECTION_IDS = ['about', 'projects', 'experience', 'education', 'contact'];
+const SECTION_IDS = ['about', 'skills', 'projects', 'experience', 'education', 'contact'];
 
 const links = [
     { id: 'about', label: 'About' },
+    { id: 'skills', label: 'Skills' },
     { id: 'projects', label: 'Projects' },
     { id: 'experience', label: 'Experience' },
     { id: 'education', label: 'Education' },
