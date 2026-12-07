@@ -87,6 +87,16 @@ function ProjectDialog({ project, onClose }: ProjectDialogProps) {
             </div>
           )}
 
+          {project.links && (
+            <div className="dialog-links">
+              {project.links.map((link) => (
+                <a key={link.href} href={link.href} target="_blank" rel="noreferrer">
+                  {link.label} ↗
+                </a>
+              ))}
+            </div>
+          )}
+
           <ul className="dialog-tech" aria-label="Technologies">
             {project.tech.map((t) => (
               <li key={t}>{t}</li>
