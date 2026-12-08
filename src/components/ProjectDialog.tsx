@@ -32,7 +32,7 @@ function ProjectDialog({ project, onClose }: ProjectDialogProps) {
   // the video's poster already is that image.
   const images = project
     ? [
-        ...(project.image && project.image !== project.video?.poster
+        ...(project.image && !project.videos?.some((v) => v.poster === project.image)
           ? [{ src: project.image, alt: project.imageAlt ?? '' }]
           : []),
         ...(project.gallery ?? []),
@@ -83,17 +83,20 @@ function ProjectDialog({ project, onClose }: ProjectDialogProps) {
             </>
           )}
 
-          {project.video && (
-            <video
-              className="dialog-video"
-              src={project.video.src}
-              poster={project.video.poster}
-              controls
-              muted={!project.video.hasAudio}
-              playsInline
-              preload="none"
-            />
-          )}
+          {project.videos?.map((video) => (
+            <figure key={video.src} className="dialog-video-figure">
+              <video
+                className="dialog-video"
+                src={video.src}
+                poster={video.poster}
+                controls
+                muted={!video.hasAudio}
+                playsInline
+                preload="none"
+              />
+              {video.caption && <figcaption>{video.caption}</figcaption>}
+            </figure>
+          ))}
 
           {images.length > 0 && (
             <div className="dialog-gallery">

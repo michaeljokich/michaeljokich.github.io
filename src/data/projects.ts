@@ -14,7 +14,7 @@ export type Project = {
   built?: string;
   role?: string;
   links?: { label: string; href: string }[];
-  video?: { src: string; poster: string; hasAudio?: boolean };
+videos?: { src: string; poster: string; hasAudio?: boolean; caption?: string }[];
 };
 
 const projects: Project[] = [
@@ -36,7 +36,10 @@ const projects: Project[] = [
               { src: '/images/garden-cart-finished.webp', alt: 'Finished garden cart holding planter buckets in the backyard' },
               { src: '/images/controller-enclosure-pump.webp', alt: 'Controller enclosure and pump on the workbench during development' },
         ],
-        video: { src: '/videos/irrigation-watering-demo.mp4', poster: '/images/irrigation-watering-poster.webp' },
+        videos: [
+            { src: '/videos/irrigation-watering-demo.mp4', poster: '/images/irrigation-watering-poster.webp', caption: 'The system watering the garden' },
+            { src: '/videos/irrigation-software-demo.mp4', poster: '/images/irrigation-software-poster.webp', caption: 'Software demo: creating a schedule, a planting and a task (2× speed)' },
+        ],
         built: 'An automated rainwater harvesting irrigation controller with a full software stack. It waters six containers across two zones on a schedule, adjusting to outdoor weather. A pump delivers about one gallon per container on each scheduled day. I\'m now tuning its software and behavior for growing vegetables.',
         tech: ['ESP32', 'Raspberry Pi', 'MQTT', 'Node-RED', 'InfluxDB', 'Vue'],
         image: '/images/irrigation-system.webp',
@@ -57,7 +60,7 @@ const projects: Project[] = [
             { src: '/images/turret-controller.webp', alt: 'Handheld touchscreen controller showing sleep time, shot count and rate of fire settings' },
             { src: '/images/esp32-mmwave-node.webp', alt: 'ESP32 sensor node wired to an mmWave radar module' },
         ],
-        video: { src: '/videos/turret-field-test.mp4', poster: '/images/turret-field-test-poster.webp', hasAudio: true },
+        videos: [{ src: '/videos/turret-field-test.mp4', poster: '/images/turret-field-test-poster.webp', hasAudio: true }],
         built: 'A two-unit control system. Two ESP32 microcontrollers work together: one reads a live data stream from a mmWave radar sensor to detect movement, and the other drives the solenoid trigger on the paintball gun. The two units talk over long range with ESP-NOW. The whole system runs on two 9V batteries.',
         result: 'The receiver only fires when the radar reports a target in range, so nothing happens when the course is empty. Each burst is capped at a configured shot count and paced at a configured rate of fire. After every burst, the controller enters a cooldown state before it will accept another trigger. Its trigger pulses are sized relative to the shot interval, and the relay starts in the off position at power-up. In live testing, with me walking in front of the radar, the system fired five shots within five seconds, then held a 10-second cooldown before it could fire again.',
         tech: ['ESP32', 'mmWave radar', 'ESP-NOW', 'Solenoid actuator'],
@@ -81,7 +84,7 @@ const projects: Project[] = [
         ],
           image: '/images/veritas-poster.webp',
           imageAlt: 'Veritas web app showing a claim being checked against sources',
-          video: { src: '/videos/veritas-demo.mp4', poster: '/images/veritas-poster.webp' },
+          videos: [{ src: '/videos/veritas-demo.mp4', poster: '/images/veritas-poster.webp' }],
     },
 ];
 

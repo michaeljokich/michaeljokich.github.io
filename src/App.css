@@ -492,3 +492,11 @@ nav a[aria-current='true'] {
     height: 160px;
   }
 }
+
+.dialog-video-figure { margin: 1rem 0; }
+.dialog-video-figure figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: center;
+}
