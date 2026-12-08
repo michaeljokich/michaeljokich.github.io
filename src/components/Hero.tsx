@@ -3,7 +3,11 @@ function Hero(){
         <section className="hero">
             <div className="hero-text">
                 <h1>Michael Jokich</h1>
-                <p>Junior IoT engineer building edge-to-cloud systems</p>
+                <p className="hero-title">Junior IoT Engineer</p>
+                <p>
+                    I build embedded IoT systems for sustainable agriculture that keep
+                    working when sensors, networks or power don't.
+                </p>
             </div>
 
             <img
