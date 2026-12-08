@@ -200,7 +200,7 @@ section h2 {
 /* Center the About section's text, like the hero */
 #about,
 #about p {
-  text-align: center;
+  text-align: left;
 }
 
 /* Add to the end of App.css */
@@ -499,4 +499,28 @@ nav a[aria-current='true'] {
   font-size: 0.85rem;
   color: var(--muted);
   text-align: center;
+}
+
+/* Space between the title line and the tagline in the hero */
+.hero-text p + p {
+  margin-top: 0.75rem;
+}
+
+/* Space between paragraphs in the About section */
+#about p + p {
+  margin-top: 1.25rem;
+}
+
+/* "Junior IoT Engineer": smaller than the name (56px), larger than the tagline (16px) */
+.hero-title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+/* The name drops to 36px on smaller screens, so the title steps down too */
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 1.25rem;
+  }
 }

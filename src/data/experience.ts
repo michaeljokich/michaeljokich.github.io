@@ -17,9 +17,8 @@ const experience = [
     location: 'Kennesaw, GA',
     dates: 'Nov 2024 – Apr 2025',
     points: [
-      'Contributed C++ fixes to a multi-tier sensor-failure fallback routine on a ProductivityOpen P1AM-200 PLC test-bench prototype for mushroom humidity control.',
-      'Studied failover from closed-loop PID/threshold control to an open-loop humidity estimate (outdoor humidity and exhaust fan speed), with a fixed timer if both sensors fail.',
-      'Took part in code reviews and debugging sessions with the lead developer on fault transitions.',
+      'Contributed C++ fixes to a multi-tier sensor-failure fallback routine on a ProductivityOpen P1AM-200 PLC development testbed that protects mushroom cultivation humidity control against hardware faults',
+      'Studied and tested automatic failover from closed-loop PID/threshold control to an open-loop estimation model, degrading safely to a fixed blind timer if both sensors fail',
     ],
   },
   {

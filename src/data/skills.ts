@@ -5,10 +5,11 @@ export type SkillGroup = {
 };
 
 const skillGroups: SkillGroup[] = [
-  { title: 'Embedded', skills: ['ESP32', 'Raspberry Pi', 'C/C++', 'mmWave radar', 'ESP-NOW', 'Relays and actuators'] },
-  { title: 'IoT and data', skills: ['MQTT', 'Node-RED', 'InfluxDB'] },
-  { title: 'Software', skills: ['TypeScript', 'JavaScript', 'React', 'Vue', 'Python'] },
-  { title: 'AI and cloud', skills: ['Google ADK', 'Gemini API', 'Google Search API'] },
+  { title: 'Embedded', skills: ['C++', 'ESP32', 'Raspberry Pi', 'ProductivityOpen P1AM-200 PLC', 'UART', 'mmWave radar', 'Relays, solenoids and pumps'] },
+  { title: 'IoT and data', skills: ['MQTT (Mosquitto)', 'ESP-NOW', 'Node-RED', 'InfluxDB', 'Docker'] },
+  { title: 'Control and safety', skills: ['Watchdog timers', 'Fail-safe interlocks', 'Sensor-fallback control', 'PID control'] },
+  { title: 'Software', skills: ['TypeScript', 'JavaScript', 'React', 'Vue.js'] },
+  { title: 'AI and cloud', skills: ['Google ADK', 'Gemini', 'Supabase'] },
   { title: 'Tools', skills: ['Git and GitHub', 'GitHub Actions', 'Vite', 'Vitest', 'ESLint'] },
 ];
 
