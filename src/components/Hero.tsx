@@ -8,6 +8,10 @@ function Hero(){
                     I build embedded IoT systems for sustainable agriculture that keep
                     working when sensors, networks or power don't.
                 </p>
+
+                <a className="resume-button" href="/Michael_Jokich_Resume_public.pdf" download>
+                    Download resume
+                </a>
             </div>
 
             <img
