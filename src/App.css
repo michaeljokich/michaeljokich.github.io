@@ -524,3 +524,32 @@ nav a[aria-current='true'] {
     font-size: 1.25rem;
   }
 }
+
+.resume-button {
+  display: inline-block;
+  margin-top: 1.25rem;
+  padding: 0.7rem 1.4rem;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.resume-button:hover,
+.resume-button:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(124, 196, 255, 0.25);
+}
+
+.resume-button:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .resume-button { transition: none; }
+  .resume-button:hover,
+  .resume-button:focus-visible { transform: none; }
+}
