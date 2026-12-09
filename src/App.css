@@ -553,3 +553,21 @@ nav a[aria-current='true'] {
   .resume-button:hover,
   .resume-button:focus-visible { transform: none; }
 }
+
+/* Card text: show about 5 lines, fade out the rest */
+.card-preview {
+  max-height: 8.5em;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent);
+  mask-image: linear-gradient(to bottom, #000 60%, transparent);
+}
+
+/* Keep every Read more button on the same line across the row */
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+.project-card .read-more {
+  margin-top: auto;
+  align-self: flex-start;
+}

@@ -58,10 +58,18 @@ function ProjectDialog({ project, onClose }: ProjectDialogProps) {
           <h4>Problem</h4>
           <p>{project.problem}</p>
 
-          {project.build && (
+          {project.built && (
             <>
-              <h4>What I built</h4>
-              <p>{project.build}</p>
+              <h4>{project.builtLabel ?? 'What I built'}</h4>
+              <p>{project.built}</p>
+            </>
+          )}
+
+
+          {project.role && (
+            <>
+              <h4>My role</h4>
+              <p>{project.role}</p>
             </>
           )}
 
