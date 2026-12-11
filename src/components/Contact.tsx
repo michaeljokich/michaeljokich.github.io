@@ -32,7 +32,7 @@ const GitHubIcon = (
 const links: ContactLink[] = [
   { label: 'Email', detail: 'Send me a message', href: 'mailto:michael.13.jokich@gmail.com', icon: MailIcon },
   { label: 'LinkedIn', detail: 'Connect with me', href: 'https://www.linkedin.com/in/mjokich/', icon: LinkedInIcon },
-  { label: 'GitHub', detail: 'See my code', href: 'https://github.com/YogShah', icon: GitHubIcon },
+  { label: 'GitHub', detail: 'See my code', href: 'https://github.com/michaeljokich', icon: GitHubIcon },
 ];
  
 function Contact() {

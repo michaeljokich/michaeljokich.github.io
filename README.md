@@ -1,6 +1,6 @@
 # Michael Jokich | Portfolio
 
-**Live site: [yogshah.github.io](https://yogshah.github.io)**
+**Live site: [michaeljokich.github.io](https://michaeljokich.github.io)**
 
 My personal portfolio as a Junior IoT Engineer. It showcases my embedded, IoT and AI projects, my experience and my education. I built it from scratch with React and TypeScript to learn modern frontend development, using the same workflow a professional team would: feature branches, pull requests, automated checks and continuous deployment.
 
@@ -64,4 +64,4 @@ Content lives in `src/data/`, separate from the components. Adding a project or 
 
 ## Contact
 
-The best ways to reach me are on the [live site](https://yogshah.github.io/#contact).
+The best ways to reach me are on the [live site](https://michaeljokich.github.io/#contact).
